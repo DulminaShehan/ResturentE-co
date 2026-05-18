@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestoLite | Cart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+  <script defer src="js/cart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html"><span class="brand-mark">R</span><span>RestoLite</span></a>
+      <nav class="nav">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="menu.html">Menu</a>
+        <a data-nav href="cart.html">Cart <span data-cart-count>0</span></a>
+        <a data-nav href="orders.html" data-auth-only>Orders</a>
+        <a data-nav href="login.html" data-guest-only>Login</a>
+        <a data-nav href="register.html" data-guest-only>Register</a>
+        <button class="hidden" data-auth-only id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container checkout-grid">
+      <section>
+        <div class="section-head">
+          <div>
+            <div class="hero-kicker">Your cart</div>
+            <h1 class="section-title">Cart items</h1>
+          </div>
+        </div>
+        <div id="cartList" class="cart-list"></div>
+        <div id="cartEmpty" class="empty hidden">Your cart is empty. Add a few dishes from the menu.</div>
+      </section>
+
+      <aside class="panel">
+        <h2>Checkout</h2>
+        <p class="small">Sign in before placing an order so the backend can attach it to your account.</p>
+        <div class="row"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+        <form id="checkoutForm" class="form-grid">
+          <label>
+            <span class="small">Delivery address</span>
+            <textarea id="deliveryAddress" class="textarea" rows="4" placeholder="Street, city, apartment"></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Place order</button>
+            <button class="btn" type="button" id="clearCartBtn">Clear cart</button>
+          </div>
+        </form>
+        <p id="checkoutMsg" class="form-note"></p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

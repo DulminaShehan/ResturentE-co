@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+  <script defer src="./js/admin.js"></script>
+</head>
+<body id="admin-dashboard">
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <h2>Admin</h2>
+      <nav>
+        <a href="./dashboard.html">Dashboard</a>
+        <a href="./products.html">Products</a>
+        <a href="./orders.html">Orders</a>
+      </nav>
+      <button id="admin-logout">Logout</button>
+    </aside>
+    <main class="content" id="admin-dashboard">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card">
+          <div class="card-title">Total Products</div>
+          <div id="total-products" class="card-value">—</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Total Orders</div>
+          <div id="total-orders" class="card-value">—</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Pending Orders</div>
+          <div id="pending-orders" class="card-value">—</div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

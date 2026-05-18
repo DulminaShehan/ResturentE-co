@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestoLite | Menu</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+  <script defer src="js/menu.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html"><span class="brand-mark">R</span><span>RestoLite</span></a>
+      <nav class="nav">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="menu.html">Menu</a>
+        <a data-nav href="cart.html">Cart <span data-cart-count>0</span></a>
+        <a data-nav href="orders.html" data-auth-only>Orders</a>
+        <a data-nav href="login.html" data-guest-only>Login</a>
+        <a data-nav href="register.html" data-guest-only>Register</a>
+        <button class="hidden" data-auth-only id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="hero-kicker">Explore the menu</div>
+          <h1 class="section-title">All food items</h1>
+          <p class="section-subtitle">Filter by category, search items, and add anything you like to cart.</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input id="searchInput" class="search" type="search" placeholder="Search dishes, drinks, or desserts" />
+      </div>
+
+      <div id="categoryFilters" class="filters"></div>
+      <div id="menuGrid" class="menu-grid"></div>
+      <div id="menuEmpty" class="empty hidden">No products match your filter.</div>
+    </div>
+  </main>
+</body>
+</html>

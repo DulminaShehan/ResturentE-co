@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestoLite | Orders</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+  <script defer src="js/orders.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html"><span class="brand-mark">R</span><span>RestoLite</span></a>
+      <nav class="nav">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="menu.html">Menu</a>
+        <a data-nav href="cart.html">Cart <span data-cart-count>0</span></a>
+        <a data-nav href="orders.html" data-auth-only>Orders</a>
+        <a data-nav href="login.html" data-guest-only>Login</a>
+        <a data-nav href="register.html" data-guest-only>Register</a>
+        <button class="hidden" data-auth-only id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="hero-kicker">Account history</div>
+          <h1 class="section-title">Your orders</h1>
+          <p class="section-subtitle">Track previous orders and see their current status.</p>
+        </div>
+      </div>
+      <div id="ordersList" class="orders-list"></div>
+      <div id="ordersEmpty" class="empty hidden">No orders found yet.</div>
+    </div>
+  </main>
+</body>
+</html>

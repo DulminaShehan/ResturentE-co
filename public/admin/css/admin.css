@@ -1,0 +1,20 @@
+:root{ --bg:#f6f7fb; --accent:#2b6cb0; --muted:#666 }
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;background:var(--bg)}
+.admin-shell{display:flex;min-height:100vh}
+.sidebar{width:220px;padding:20px;background:#fff;border-right:1px solid #e6e6e6}
+.sidebar h2{margin:0 0 10px}
+.sidebar nav a{display:block;padding:8px 0;color:var(--accent);text-decoration:none}
+.sidebar button{margin-top:20px;padding:8px 12px}
+.content{flex:1;padding:24px}
+.content-header{display:flex;justify-content:space-between;align-items:center}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th,.table td{padding:8px;border:1px solid #e8e8e8;text-align:left}
+.card{background:#fff;padding:16px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,0.03);display:inline-block;margin-right:12px;min-width:160px}
+.card-title{color:var(--muted);font-size:12px}
+.card-value{font-size:20px;font-weight:600;margin-top:6px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-content{background:#fff;padding:18px;border-radius:6px;min-width:320px}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+label{display:block;margin:8px 0}

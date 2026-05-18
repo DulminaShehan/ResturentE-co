@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RestoLite | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html" aria-label="RestoLite home">
+        <span class="brand-mark">R</span>
+        <span>RestoLite</span>
+      </a>
+
+      <nav class="nav nav-center" aria-label="Primary navigation">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="menu.html">Menu</a>
+        <a data-nav href="#about">About us</a>
+      </nav>
+
+      <div class="nav-icons" aria-label="Quick actions">
+        <button type="button" class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 1 1 5.292 14.003l4.352 4.352-1.414 1.414-4.352-4.352A8 8 0 0 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+        </button>
+        <a href="login.html" class="icon-btn" aria-label="User account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 12c4.418 0 8 2.239 8 5v3H4v-3c0-2.761 3.582-5 8-5Zm0 2c-3.418 0-6 1.567-6 3v1h12v-1c0-1.433-2.582-3-6-3Z"/></svg>
+        </a>
+        <a data-nav href="cart.html" class="icon-btn cart-icon" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6 4h-2v2h1.2l1.68 8.39A2 2 0 0 0 8.84 16H18v-2H8.84l-.4-2H18a2 2 0 0 0 1.94-1.51L21 6H8.41l-.3-1.45A2 2 0 0 0 6 4Zm2 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm9 0a2 2 0 1 0 .001 3.999A2 2 0 0 0 17 18Z"/></svg>
+          <span class="cart-badge" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <article class="hero-copy">
+          <p class="hero-kicker">WELCOME TO OUR RESTAURANT</p>
+          <h1>Enjoy healthy &amp;<br>delicious food.</h1>
+          <p>Fresh ingredients, crafted with care, delivered with speed. Explore our menu and find your next favorite bite.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="menu.html">Order now</a>
+            <a class="btn btn-secondary" href="menu.html">View Menu</a>
+          </div>
+        </article>
+
+        <aside class="hero-media" aria-label="Featured dish image">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1200&q=80" alt="Fresh baked croissant and breakfast plate" />
+        </aside>
+      </div>
+    </section>
+
+    <section class="hero-band" aria-label="Restaurant highlights">
+      <div class="hero-band-inner container">
+        <div class="hero-band-copy">
+          <p>From healthy bowls to gourmet comfort food, we bring top-rated dishes from trusted kitchens to your table.</p>
+        </div>
+        <div class="hero-band-stats">
+          <article>
+            <strong>400+</strong>
+            <span>Food items</span>
+          </article>
+          <article>
+            <strong>78+</strong>
+            <span>Restaurants</span>
+          </article>
+          <article>
+            <strong>40k+</strong>
+            <span>Happy customers</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="hero-kicker">About us</div>
+            <h2 class="section-title">Crafted meals, better ingredients</h2>
+            <p class="section-subtitle">We partner with passionate chefs and local suppliers to serve food that tastes good and feels good.</p>
+          </div>
+          <a class="btn btn-primary" href="menu.html">Go to Menu</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> RestoLite</div>
+  </footer>
+</body>
+</html>
